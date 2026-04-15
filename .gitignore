@@ -1,0 +1,16 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+
+# Data files (user-specific)
+*.xlsx
+*.docx
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
